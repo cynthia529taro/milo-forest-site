@@ -18,13 +18,6 @@ for (const button of tracks) {
   });
 }
 
-document.querySelector('#play').addEventListener('click', event => {
-  if (location.protocol === 'file:') {
-    event.preventDefault();
-    document.querySelector('#local-help').showModal();
-  }
-});
-
 const castNav = document.querySelector('.cast-nav');
 const tabs = Array.from(castNav.querySelectorAll('a'));
 castNav.setAttribute('role', 'tablist');

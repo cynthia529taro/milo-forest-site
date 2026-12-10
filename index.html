@@ -4,23 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#f8f6ee">
-  <meta name="description" content="A kitten, three woodland friends and a song that grows with every encounter. Play Milo’s Forest in your browser and explore the art behind the game.">
-  <title>Milo’s Forest · Play and explore</title>
+  <meta name="description" content="A kitten, three woodland friends and a song that grows with every encounter. Play Milo’s Forest Adventure in your browser and explore the art behind the game.">
+  <title>Milo’s Forest Adventure · Play and explore</title>
   <link rel="icon" type="image/webp" href="./media/milo-portrait.webp">
-  <link rel="stylesheet" href="./style.css?v=art-3">
+  <link rel="stylesheet" href="./style.css?v=adventure-1">
 </head>
 <body>
   <a class="skip" href="#top">Skip to content</a>
-  <header class="mast wrap">
-    <a class="wordmark" href="#top">Milo’s Forest</a>
-    <nav aria-label="Main navigation"><a href="#trails">The game</a><a href="#art">Art journal</a><a href="#music">Music</a><a href="./project/">Project notes</a></nav>
+  <header class="site-head">
+    <div class="mast wrap">
+      <a class="wordmark" href="#top">Milo’s Forest Adventure</a>
+      <nav aria-label="Main navigation"><a href="#trails">The game</a><a href="#art">Art journal</a><a href="#music">Music</a><a href="./project/">Project notes</a></nav>
+      <a class="play play-nav" href="./play/"><span class="play-icon" aria-hidden="true"></span>Play in browser</a>
+    </div>
   </header>
   <main id="top">
     <section class="hero wrap" aria-labelledby="game-title">
       <div class="hero-copy">
-        <h1 id="game-title">Milo’s <em>Forest</em></h1>
+        <h1 id="game-title"><span>Milo’s Forest</span> <em>Adventure</em></h1>
         <p class="intro">Under the oak lies a silent wind chime. Down by the creek, a leaf boat keeps drifting back to shore. Follow Milo the kitten to find out what three forest friends need.</p>
-        <a class="play" id="play" href="./play/">Play in browser <span aria-hidden="true">→</span></a>
+        <a class="play" id="play" href="./play/"><span class="play-icon" aria-hidden="true"></span>Play in browser</a>
         <p class="controls">WASD to move · Mouse to look · E to interact</p>
       </div>
       <figure class="cover"><img fetchpriority="high" width="1536" height="1024" src="./media/art/forest-friends.webp" srcset="./media/art/forest-friends-small.webp 768w, ./media/art/forest-friends.webp 1536w" sizes="(max-width: 760px) 94vw, (max-width: 1300px) 54vw, 680px" alt="At the creek, Milo reaches for a leaf boat as Hazel, Clover and Bramble watch from the banks."></figure>
@@ -145,12 +148,12 @@
       <a class="text-link" href="./project/">Design, team &amp; playtest <span aria-hidden="true">→</span></a>
     </section>
   </main>
-  <footer class="wrap site-footer"><span class="wordmark">Milo’s Forest</span><span>Unity 2022.3 · Web edition CS31 · <a href="./play/FontLicense.txt">Font licence</a></span></footer>
+  <footer class="wrap site-footer"><span class="wordmark">Milo’s Forest Adventure</span><span>Unity 2022.3 · Based on CS31 · <a href="./play/FontLicense.txt">Font licence</a></span></footer>
   <dialog id="art-view" aria-labelledby="art-view-title">
     <div class="viewer-head"><h2 id="art-view-title">Artwork</h2><a id="art-source" target="_blank" rel="noopener">Full-size image ↗</a><form method="dialog"><button autofocus>Close</button></form></div>
     <img id="art-view-image" alt="">
   </dialog>
-  <dialog id="local-help" aria-labelledby="local-title"><h2 id="local-title">Start the local preview</h2><p>Run the preview launcher in the downloaded folder, then select Play in browser on the page it opens.</p><form method="dialog"><button>Got it</button></form></dialog>
-  <script src="./site.js?v=art-3"></script>
+  <script src="./play-links.js"></script>
+  <script src="./site.js?v=adventure-1"></script>
 </body>
 </html>
