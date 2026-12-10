@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Milo’s Forest · Design and playtest</title>
+    <meta name="description" content="Hazel asks Milo to hang a wind chime. Clover wants to launch a leaf boat without anyone taking over. In our game, a kitten has to listen closely enough to tell the difference.">
+    <link rel="icon" href="../media/milo-portrait.webp">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./notes.css">
+    <link rel="alternate" hreflang="en" href="./">
+    <link rel="alternate" hreflang="zh-CN" href="./zh.html">
+  </head>
+  <body>
+    <header class="mast wrap">
+      <a class="wordmark" href="../">Milo’s Forest</a>
+      <nav>
+        <a href="#design">Design</a>
+        <a href="#study">Playtest</a>
+        <a href="#team">Team</a>
+        <a hreflang="zh-CN" href="zh.html">简体中文</a>
+      </nav>
+    </header>
+    <main class="notes-wrap">
+      <section class="opening">
+        <div>
+          <p class="course">Milo’s Forest Adventure · CSS5190</p>
+          <h1>Who gets to take the next step?</h1>
+          <p>Hazel asks Milo to hang a wind chime. Clover wants to launch a leaf boat without anyone taking over. In our game, a kitten has to listen closely enough to tell the difference.</p>
+          <a class="play" href="../play/">Play the game ↗</a>
+        </div>
+        <figure>
+          <img src="../media/creek-path.webp" alt="Milo reaches the creek where Clover hopes to set sail.">
+        </figure>
+      </section>
+      <section id="design">
+        <div class="spread">
+          <h2>What we wanted players to practise</h2>
+          <p>We designed this third-person game for university students. We wanted players to notice what a friend is asking for, choose a form of help that fits, and adjust if the friend changes their mind. A first visit was designed to take about 12–18 minutes.</p>
+        </div>
+        <h2 class="subhead">How a request became a puzzle</h2>
+        <p class="lead">We started with three different wishes and worked backwards. What would the player need to see or hear to know whether the help had worked? Each animal gives a different answer.</p>
+        <div class="animals">
+          <article>
+            <img src="../media/tree-path.webp" loading="lazy" alt="">
+            <h3>Hazel and the wind chime</h3>
+            <p class="wish">“Could you hang it for me?”</p>
+            <details>
+              <summary>See how we built this encounter</summary>
+              <p>A quick tap makes a sound. Hazel wants the wind to keep the bell ringing. A branch that stops the clapper gives the player something to investigate and try again.</p>
+            </details>
+          </article>
+          <article>
+            <img src="../media/creek-path.webp" loading="lazy" alt="">
+            <h3>Clover and the leaf boat</h3>
+            <p class="wish">“I want to launch it.”</p>
+            <details>
+              <summary>See how we built this encounter</summary>
+              <p>The leaf shows where the current goes before the boat is launched. Players can change the water’s path and then return to Clover, who gets to make the launch.</p>
+            </details>
+          </article>
+          <article>
+            <img src="../media/garden-path.webp" loading="lazy" alt="">
+            <h3>Bramble and the two flowers</h3>
+            <p class="wish">“This time, let me carry it.”</p>
+            <details>
+              <summary>See how we built this encounter</summary>
+              <p>The first flower blooms when the water arrives. For the second, the shell and the drip are familiar, but Bramble’s wish has changed. Stepping aside becomes a meaningful action.</p>
+              <figure class="evidence">
+                <a href="../media/bramble-handover.png" target="_blank" rel="noopener">
+                  <img src="../media/bramble-handover.png" loading="lazy" alt="In the browser game, Bramble asks to carry the water as soon as the first flower blooms.">
+                </a>
+                <figcaption>In the browser game, Bramble asks to carry the water as soon as the first flower blooms.</figcaption>
+              </figure>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section class="spread">
+        <h2>What changed during development</h2>
+        <div>
+          <p>The leaf boat began as a curled leaf generated in Python. A pale sail made it easier to follow from the kitten’s eye level. We also layered the score so that a friend’s part stays audible along the next path. On the project home page you can compare the model with the in-game boat and switch between piano and ensemble at the same bar.</p>
+          <div class="actions">
+            <a href="../#art">See the original and in-game boat ↗</a>
+            <a href="../#music">Compare the two arrangements ↗</a>
+          </div>
+        </div>
+      </section>
+      <section id="study">
+        <div class="spread">
+          <h2>What happened in the playtest?</h2>
+          <p>Ten first-year master’s students aged 23–25 played the Windows prototype. Each answered two new campus scenarios before play and two afterwards. Five received form A first and five received form B first. Each form had one request for guidance and one request for direct help.</p>
+        </div>
+        <div class="results">
+          <table>
+            <caption>Choices that matched the classmate’s latest request</caption>
+            <thead>
+              <tr>
+                <th scope="col">What the classmate wanted</th>
+                <th scope="col">Before</th>
+                <th scope="col">After</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">To try it themselves</th>
+                <td>6 / 10</td>
+                <td>8 / 10</td>
+              </tr>
+              <tr>
+                <th scope="row">Someone to do it for them</th>
+                <td>7 / 10</td>
+                <td>7 / 10</td>
+              </tr>
+              <tr>
+                <th scope="row">All choices combined</th>
+                <td>13 / 20 (65%)</td>
+                <td>15 / 20 (75%)</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Two more choices matched across the twenty responses. Both additional matches came from requests for guidance. Three students improved their total score, five stayed at the same score, and two scored lower.</p>
+        </div>
+        <div class="reflections">
+          <article>
+            <h3>How students explained their choices</h3>
+            <p>On the item asking for a one-sentence reason, the mean score rose from 0.50 to 0.70 out of 2. The top score required noticing a change in the request and linking the decision to it. These scores came from a single AI-assisted coding pass. Students also rated their experience of competence at 6.37 out of 7.</p>
+          </article>
+          <article>
+            <h3>What can we conclude?</h3>
+            <p>These are immediate results from ten students in one programme. Five already had full choice scores before playing. There was no control group or later follow-up, so whether the skill lasts or carries into everyday helping remains an open question.</p>
+          </article>
+          <article>
+            <h3>What we would revisit</h3>
+            <p>The recordings gave us a concrete design question. Two runs included an extra water delivery after Bramble had asked to take over. The team also flagged the easily missed leaf-test key and the visual difference between the two shells for another design pass.</p>
+          </article>
+        </div>
+      </section>
+      <section id="team" class="spread">
+        <div>
+          <h2>The team</h2>
+          <p class="team-name">Non-full-time Developers</p>
+        </div>
+        <ul class="team">
+          <li>
+            <strong>Zhitong Yang</strong>
+            <span>Project lead and game designer</span>
+          </li>
+          <li>
+            <strong>Jinyang Yuan</strong>
+            <span>Game developer</span>
+          </li>
+          <li>
+            <strong>Mian Luo</strong>
+            <span>Game developer</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="wrap case-footer">
+      <p>Study and credits from the CSS5190 final project report, 10 December 2026, sections 3–6 and the title page. The evaluation used the Windows prototype. This site hosts the CS31 browser edition.</p>
+      <a href="../">Project home ↗</a>
+    </footer>
+  </body>
+</html>

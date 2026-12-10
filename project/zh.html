@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Milo 的森林 · 设计与试玩研究</title>
+    <meta name="description" content="Hazel 希望有人替它挂好风铃，Clover 却想亲手放船。同样是来请小猫帮忙，两位朋友想要的其实是不同的事。">
+    <link rel="icon" href="../media/milo-portrait.webp">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="./notes.css">
+    <link rel="alternate" hreflang="en" href="./">
+    <link rel="alternate" hreflang="zh-CN" href="./zh.html">
+  </head>
+  <body>
+    <header class="mast wrap">
+      <a class="wordmark" href="../">Milo 的森林</a>
+      <nav>
+        <a href="#design">设计过程</a>
+        <a href="#study">试玩研究</a>
+        <a href="#team">团队</a>
+        <a hreflang="en" href="./">English</a>
+      </nav>
+    </header>
+    <main class="notes-wrap">
+      <section class="opening">
+        <div>
+          <p class="course">Milo’s Forest Adventure · CSS5190</p>
+          <h1>什么时候，该把事情交还给朋友？</h1>
+          <p>Hazel 希望有人替它挂好风铃，Clover 却想亲手放船。同样是来请小猫帮忙，两位朋友想要的其实是不同的事。</p>
+          <a class="play" href="../play/">浏览器试玩 ↗</a>
+        </div>
+        <figure>
+          <img src="../media/creek-path.webp" alt="Milo 来到溪边，小兔正等着放船。">
+        </figure>
+      </section>
+      <section id="design">
+        <div class="spread">
+          <h2>我们想让玩家练习什么</h2>
+          <p>这款第三人称游戏面向大学生，设计的首次体验时长约为 12–18 分钟。我们希望玩家先弄清楚朋友想要什么，再决定是替它做、帮它迈出第一步，还是在它改主意时退开一点。</p>
+        </div>
+        <h2 class="subhead">怎样把一句请求做成关卡</h2>
+        <p class="lead">我们先写下三位朋友各自的愿望，再考虑玩家需要看见或听见什么，才能知道自己的帮忙有没有奏效。森林里的三件小事给了我们三种做法。</p>
+        <div class="animals">
+          <article>
+            <img src="../media/tree-path.webp" loading="lazy" alt="">
+            <h3>Hazel 的风铃</h3>
+            <p class="wish">「能替我把它挂好吗？」</p>
+            <details>
+              <summary>展开关卡设计</summary>
+              <p>用爪子拨一下也能让铃响，可松鼠想听的是风自己拨响它。如果小木锤碰上树枝，铃声会停下来，玩家可以顺着这个现象再找位置。</p>
+            </details>
+          </article>
+          <article>
+            <img src="../media/creek-path.webp" loading="lazy" alt="">
+            <h3>Clover 的叶船</h3>
+            <p class="wish">「我想自己放船。」</p>
+            <details>
+              <summary>展开关卡设计</summary>
+              <p>一片试水叶让玩家先看见水往哪里走。玩家可以设法改变水流，把最后放船的那一步留给等在岸边的小兔。</p>
+            </details>
+          </article>
+          <article>
+            <img src="../media/garden-path.webp" loading="lazy" alt="">
+            <h3>Bramble 的花圃</h3>
+            <p class="wish">「这回让我自己搬吧。」</p>
+            <details>
+              <summary>展开关卡设计</summary>
+              <p>第一盆花收到水就会开放。到了第二盆，屋檐和果壳都没变，变的是刺猬的请求。这一次，往旁边挪一步也成了有意义的操作。</p>
+              <figure class="evidence">
+                <a href="../media/bramble-handover.png" target="_blank" rel="noopener">
+                  <img src="../media/bramble-handover.png" loading="lazy" alt="网页版实机画面中，第一盆花浇好后，刺猬开口说要自己搬水。">
+                </a>
+                <figcaption>网页版实机画面中，第一盆花浇好后，刺猬开口说要自己搬水。</figcaption>
+              </figure>
+            </details>
+          </article>
+        </div>
+      </section>
+      <section class="spread">
+        <h2>做出来之后，我们改了什么</h2>
+        <div>
+          <p>叶船最早是一片用 Python 生成的卷叶。把视角降到小猫的高度后，我们给它加上一面浅色的帆，方便玩家从岸上追踪它的去向。配乐也和关卡进度连在一起。告别一位朋友后，它的声音还会留在下一段路上。首页可以对照叶船原型和实机，也可以在同一小节切换钢琴与合奏。</p>
+          <div class="actions">
+            <a href="../#art">看叶船从原型到实机 ↗</a>
+            <a href="../#music">听同一段音乐的两种编配 ↗</a>
+          </div>
+        </div>
+      </section>
+      <section id="study">
+        <div class="spread">
+          <h2>试玩之后，同学们怎样选择？</h2>
+          <p>10 位 23–25 岁的硕士一年级学生试玩了 Windows 原型。每人在试玩前后各做两道校园情境题，分别涉及「我想自己试」和「这件事请你替我做」。5 人先答 A 卷、后答 B 卷，另 5 人顺序相反。</p>
+        </div>
+        <div class="results">
+          <table>
+            <caption>符合对方最新请求的选择</caption>
+            <thead>
+              <tr>
+                <th scope="col">对方当时想要什么</th>
+                <th scope="col">试玩前</th>
+                <th scope="col">试玩后</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">想自己试，请给个起点</th>
+                <td>6 / 10</td>
+                <td>8 / 10</td>
+              </tr>
+              <tr>
+                <th scope="row">请对方直接代做</th>
+                <td>7 / 10</td>
+                <td>7 / 10</td>
+              </tr>
+              <tr>
+                <th scope="row">合计</th>
+                <td>13 / 20（65%）</td>
+                <td>15 / 20（75%）</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>20 次选择中，试玩后多出两次与请求相符的选择，两次都来自「想自己试」的题目。按个人总分看，3 人提高，5 人持平，2 人下降。</p>
+        </div>
+        <div class="reflections">
+          <article>
+            <h3>同学们怎样解释自己的做法</h3>
+            <p>一道题要求用一句话解释选择。理由平均分从 0.50 升至 0.70，满分为 2。拿到满分需要指出对方的请求发生了什么变化，以及自己为什么随之调整。理由由 AI 辅助进行了单轮编码。试玩后，玩家对游戏中胜任感的平均评分为 6.37 分，满分为 7 分。</p>
+          </article>
+          <article>
+            <h3>这次结果能说明多少</h3>
+            <p>这是同一专业 10 位同学在试玩前后的即时表现。5 人在前测就拿到了选择题满分。由于没有对照组和延迟测量，能否把这种判断保持下来、用在日常合作里，还需要后续研究。</p>
+          </article>
+          <article>
+            <h3>下一轮想改什么</h3>
+            <p>有两段录像里，刺猬说想自己搬水后，玩家还是又送了一次水。我们也想让溪边的试水键更容易发现，让玩家从画面上更容易分辨完整果壳和破壳。</p>
+          </article>
+        </div>
+      </section>
+      <section id="team" class="spread">
+        <div>
+          <h2>制作团队</h2>
+          <p class="team-name">Non-full-time Developers</p>
+        </div>
+        <ul class="team">
+          <li>
+            <strong>Zhitong Yang</strong>
+            <span>项目负责人、游戏设计</span>
+          </li>
+          <li>
+            <strong>Jinyang Yuan</strong>
+            <span>游戏开发</span>
+          </li>
+          <li>
+            <strong>Mian Luo</strong>
+            <span>游戏开发</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+    <footer class="wrap case-footer">
+      <p>研究数据和团队署名取自 2026 年 12 月 10 日的 CSS5190 结课报告封面及第 3–6 节。报告中的参与者试玩 Windows 原型，本网站提供 CS31 网页版。</p>
+      <a href="../">项目首页 ↗</a>
+    </footer>
+  </body>
+</html>

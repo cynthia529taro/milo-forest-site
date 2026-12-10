@@ -9,7 +9,7 @@
 </head>
 <body>
   <main>
-    <header><a href="../">← 返回项目首页</a><span lang="en">Milo’s Forest</span></header>
+    <header><a href="../">← 项目首页</a><span lang="en">Milo’s Forest</span><a href="../project/" target="_blank" rel="noopener">项目介绍 / About ↗</a></header>
     <div class="stage">
       <canvas id="unity-canvas" width="960" height="600" tabindex="-1" aria-label="Milo 的森林游戏画面"></canvas>
       <div id="unity-loading-bar" role="status">
@@ -19,6 +19,11 @@
     </div>
     <footer><span>WASD 移动 · 鼠标环视 · E 互动 · Esc 菜单</span><button type="button" id="fullscreen" disabled>全屏试玩</button></footer>
     <p class="touch">试玩需要键盘和鼠标。手机上也可以返回首页，看美术手记、听配乐。</p>
+    <details class="project-note"><summary>关于游戏、团队与试玩研究 / About the project</summary>
+      <p>松鼠、小兔和刺猬各有自己的打算。我们希望玩家练习判断朋友想要哪一种帮助，也能在对方改变主意时给它留出自己动手的空间。</p>
+      <p lang="en">Non-full-time Developers built three encounters about choosing how to help. Our project notes trace the design decisions and the results of a ten-student playtest.</p>
+      <p><a href="../project/zh.html" target="_blank" rel="noopener">中文项目介绍 ↗</a>　<a href="../project/" target="_blank" rel="noopener" lang="en">English project notes ↗</a></p>
+    </details>
     <p id="notice" role="status" hidden></p>
   </main>
   <script src="./Build/play.loader.js"></script>

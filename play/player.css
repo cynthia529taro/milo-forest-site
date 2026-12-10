@@ -23,3 +23,7 @@ button:disabled { opacity: .5; }
 .touch { display: none; }
 #notice, .touch { font-size: .9rem; line-height: 1.6; }
 @media (pointer: coarse) { .touch { display: block; } }
+.project-note { margin-top: 16px; padding-top: 12px; border-top: 1px solid #bec8b4; font-size: .87rem; }
+.project-note summary { width: fit-content; cursor: pointer; }
+.project-note p { max-width: 68ch; line-height: 1.6; }
+.project-note a { text-decoration: underline; text-underline-offset: 3px; }
