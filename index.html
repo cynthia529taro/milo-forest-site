@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f6f5e9">
+  <meta name="description" content="跟小猫 Milo 去森林里帮三位朋友，再回到空地听它们把各自的声音凑成一首曲子。">
+  <title>Milo 的森林 · 项目手记</title>
+  <link rel="icon" type="image/webp" href="./media/milo-portrait.webp">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="mast wrap">
+    <a class="wordmark" href="#top" lang="en">Milo’s Forest</a>
+    <nav aria-label="站内导航"><a href="#trails">三条小路</a><a href="#art">美术手记</a><a href="#music">听配乐</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap" aria-labelledby="game-title">
+      <div class="hero-copy">
+        <h1 id="game-title"><span lang="en">Milo</span> 的森林</h1>
+        <p>小猫 Milo 想知道，橡树上的风铃为什么没响，溪里的叶船又为什么总是漂回来。每帮到一位朋友，就有一种声音陪它走下一段路。</p>
+        <div class="actions"><a class="play" id="play" href="./play/">浏览器试玩 <span aria-hidden="true">↗</span></a><a class="listen" href="#music">先听听配乐 <span aria-hidden="true">↓</span></a></div>
+        <p class="controls">电脑键鼠游玩 · WASD 移动，鼠标环视，E 互动</p>
+      </div>
+      <figure class="cover"><img src="./media/oak.webp" width="1600" height="900" alt="橘色幼猫 Milo 跑过林间小路，身后是低垂的橡树枝。"></figure>
+    </section>
+
+    <section class="section wrap" id="trails" aria-labelledby="trails-title">
+      <h2 id="trails-title">从空地出发，有三条小路</h2>
+      <div class="trails">
+        <article><img loading="lazy" src="./media/tree-path.webp" alt="通往风铃橡树的小路和伸向地面的树枝。"><h3>Hazel 的风铃</h3><p>风把叶子吹动了，铃却还安安静静。跟松鼠到树上找个位置，挂起来听听。</p></article>
+        <article><img loading="lazy" src="./media/creek-path.webp" alt="溪水在两岸之间分流，红旗立在下游。"><h3>Clover 的叶船</h3><p>小兔想把船送到下游的红旗边。先放一片落叶，看看水会把它带去哪儿。</p></article>
+        <article><img loading="lazy" src="./media/garden-path.webp" alt="花园的屋檐下摆着两只果壳，刺猬守在花盆旁。"><h3>Bramble 的花圃</h3><p>屋檐一直在滴水，两盆花却垂着头。蹲到刺猬身边，看看雨滴究竟落在了哪儿。</p></article>
+      </div>
+    </section>
+
+    <section class="art-band" id="art" aria-labelledby="art-title"><div class="section wrap art-inner">
+      <div class="art-intro"><h2 id="art-title">美术手记</h2><p>一片叶子要放进游戏里，除了像一艘船，还得让玩家站在岸上就看得见它。</p></div>
+      <div class="notes">
+        <details open><summary>叶船怎样从一片叶子变成关卡道具</summary>
+          <div class="pair"><figure><img loading="lazy" src="./media/leaf-model.webp" alt="原型模型是一片卷起边缘、带有叶脉的绿色叶子。"><figcaption>最初的船身 · 模型预览</figcaption></figure><figure><img loading="lazy" src="./media/leaf-in-game.webp" alt="实机近景里，竖起的小帆露出了水面。"><figcaption>加上桅杆和叶帆 · 开发时的实机画面</figcaption></figure></div>
+          <p>我们用 Python 生成卷起的叶面、叶脉和叶柄，导出 GLB 模型。后来保留船身，给它加了芦苇桅杆和一片浅色叶帆。这样从小猫的高度看过去，船在水里拐弯时也容易认出来。</p>
+        </details>
+        <details><summary>Milo 的脸怎样放进对话框</summary>
+          <div class="pair character"><figure><img loading="lazy" src="./media/milo-concept.webp" alt="橘色幼猫的多角度设定图。"><figcaption>角色设定图</figcaption></figure><figure><img loading="lazy" src="./media/milo-portrait.webp" alt="对话框使用的橘猫透明底头像。"><figcaption>游戏使用的二维头像</figcaption></figure></div>
+          <p>设定图里最容易认出 Milo 的是略窄的脸和竖起的耳朵。我们对照原型反复挑选、调整头像，让它缩进对话框后仍然像一只幼猫。</p>
+        </details>
+        <details><summary>树洞怎样放进森林</summary>
+          <p>树洞屋的起点是 Meshy 导出的 FBX 模型。接入时先核对网格、贴图和实际尺寸，再在 Unity 里调整材质色调，让树皮和周围的林地看起来属于同一个地方。</p>
+        </details>
+      </div>
+    </div></section>
+
+    <section class="section wrap score" id="music" aria-labelledby="music-title">
+      <div><h2 id="music-title">把声音带回家</h2><p>启程时只有钢琴。松鼠带来风铃，小兔带来拇指琴，刺猬带来雨滴的节奏。每个声音加入后，都会继续陪着 Milo。</p></div>
+      <div class="player"><div class="switch" role="group" aria-label="比较同八小节的两种编配"><button type="button" data-track="piano" aria-pressed="true">开场钢琴</button><button type="button" data-track="ensemble" aria-pressed="false">完整合奏</button></div>
+        <audio id="audio" controls preload="none" aria-label="《把声音带回家》八小节试听" src="./media/piano.wav"></audio>
+        <p class="caption">同一段八小节，可以边听边切换。</p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><span lang="en">Milo’s Forest</span><span>Unity 2022.3 · 试玩版本 CS31 · <a href="./play/FontLicense.txt">网页字体许可</a></span></footer>
+  <dialog id="local-help"><h2>打开本地试玩</h2><p>在预览包里双击「打开本地预览.cmd」，然后在打开的网页上点「浏览器试玩」。</p><form method="dialog"><button>知道了</button></form></dialog>
+  <script src="./site.js"></script>
+</body>
+</html>

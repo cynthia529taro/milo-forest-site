@@ -1,0 +1,25 @@
+:root {
+  background: #f4f2e6;
+  color: #293d30;
+  font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100svh; display: grid; place-items: center; }
+main { width: min(960px, calc(100% - 32px)); margin: 20px 0; }
+header, footer { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+header { margin-bottom: 12px; }
+header span { font: italic 1.45rem Georgia, serif; }
+a { color: inherit; font-size: .9rem; text-decoration: none; }
+a:hover { text-decoration: underline; }
+a:focus-visible, button:focus-visible { outline: 3px solid #a35225; outline-offset: 3px; }
+.stage { position: relative; background: #25392c; }
+canvas { display: block; width: 100%; aspect-ratio: 8 / 5; outline: none; }
+canvas:fullscreen { width: 100vw; height: 100vh; }
+#unity-loading-bar { position: absolute; inset: 0; display: grid; align-content: center; justify-items: center; gap: 14px; color: #f6f5e9; background: #25392c; }
+progress { accent-color: #e4b971; width: min(200px, 65%); height: 8px; }
+footer { margin-top: 12px; font-size: .82rem; line-height: 1.6; }
+button { border: 1px solid #687e64; border-radius: 4px; padding: 5px 12px; background: transparent; color: inherit; cursor: pointer; white-space: nowrap; }
+button:disabled { opacity: .5; }
+.touch { display: none; }
+#notice, .touch { font-size: .9rem; line-height: 1.6; }
+@media (pointer: coarse) { .touch { display: block; } }

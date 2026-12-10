@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Milo 的森林 · 浏览器试玩</title>
+  <link rel="icon" type="image/webp" href="../media/milo-portrait.webp">
+  <link rel="stylesheet" href="./player.css">
+</head>
+<body>
+  <main>
+    <header><a href="../">← 返回项目首页</a><span lang="en">Milo’s Forest</span></header>
+    <div class="stage">
+      <canvas id="unity-canvas" width="960" height="600" tabindex="-1" aria-label="Milo 的森林游戏画面"></canvas>
+      <div id="unity-loading-bar" role="status">
+        <span id="progress-label">正在打开森林…</span>
+        <progress id="progress" value="0" max="1" aria-label="游戏下载进度"></progress>
+      </div>
+    </div>
+    <footer><span>WASD 移动 · 鼠标环视 · E 互动 · Esc 菜单</span><button type="button" id="fullscreen" disabled>全屏试玩</button></footer>
+    <p class="touch">试玩需要键盘和鼠标。手机上也可以返回首页，看美术手记、听配乐。</p>
+    <p id="notice" role="status" hidden></p>
+  </main>
+  <script src="./Build/play.loader.js"></script>
+  <script src="./player.js"></script>
+</body>
+</html>
