@@ -6,7 +6,7 @@ const fullscreen = document.querySelector('#fullscreen');
 const notice = document.querySelector('#notice');
 
 function showError(message) {
-  label.textContent = '游戏没能打开。可以刷新重试，或返回项目首页。';
+  label.textContent = 'The game could not open. Refresh to try again, or return to the home page.';
   loading.style.display = 'grid';
   progress.hidden = true;
   notice.textContent = String(message);
@@ -32,12 +32,12 @@ const config = {
 if (typeof createUnityInstance === 'function') {
   createUnityInstance(canvas, config, fraction => {
     progress.value = fraction;
-    label.textContent = '正在打开森林… ' + Math.round(fraction * 100) + '%';
+    label.textContent = 'Opening the forest… ' + Math.round(fraction * 100) + '%';
   }).then(game => {
     loading.style.display = 'none';
     fullscreen.disabled = false;
     fullscreen.addEventListener('click', () => game.SetFullscreen(1));
   }).catch(showError);
 } else {
-  showError('未能加载 Unity 网页播放器。');
+  showError('The Unity web player could not load.');
 }

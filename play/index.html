@@ -1,32 +1,32 @@
 <!doctype html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Milo 的森林 · 浏览器试玩</title>
+  <meta name="description" content="Play Milo’s Forest in your browser with a keyboard and mouse.">
+  <title>Play Milo’s Forest</title>
   <link rel="icon" type="image/webp" href="../media/milo-portrait.webp">
-  <link rel="stylesheet" href="./player.css">
+  <link rel="stylesheet" href="./player.css?v=art-3">
 </head>
 <body>
   <main>
-    <header><a href="../">← 项目首页</a><span lang="en">Milo’s Forest</span><a href="../project/" target="_blank" rel="noopener">项目介绍 / About ↗</a></header>
+    <header><a href="../">← Home</a><span>Milo’s Forest</span><a href="../project/" target="_blank" rel="noopener">Project notes ↗</a></header>
     <div class="stage">
-      <canvas id="unity-canvas" width="960" height="600" tabindex="-1" aria-label="Milo 的森林游戏画面"></canvas>
+      <canvas id="unity-canvas" width="960" height="600" tabindex="-1" aria-label="Milo’s Forest game screen"></canvas>
       <div id="unity-loading-bar" role="status">
-        <span id="progress-label">正在打开森林…</span>
-        <progress id="progress" value="0" max="1" aria-label="游戏下载进度"></progress>
+        <span id="progress-label">Opening the forest…</span>
+        <progress id="progress" value="0" max="1" aria-label="Game download progress"></progress>
       </div>
     </div>
-    <footer><span>WASD 移动 · 鼠标环视 · E 互动 · Esc 菜单</span><button type="button" id="fullscreen" disabled>全屏试玩</button></footer>
-    <p class="touch">试玩需要键盘和鼠标。手机上也可以返回首页，看美术手记、听配乐。</p>
-    <details class="project-note"><summary>关于游戏、团队与试玩研究 / About the project</summary>
-      <p>松鼠、小兔和刺猬各有自己的打算。我们希望玩家练习判断朋友想要哪一种帮助，也能在对方改变主意时给它留出自己动手的空间。</p>
-      <p lang="en">Non-full-time Developers built three encounters about choosing how to help. Our project notes trace the design decisions and the results of a ten-student playtest.</p>
-      <p><a href="../project/zh.html" target="_blank" rel="noopener">中文项目介绍 ↗</a>　<a href="../project/" target="_blank" rel="noopener" lang="en">English project notes ↗</a></p>
+    <footer><span><kbd>WASD</kbd> Move · Mouse to look · <kbd>E</kbd> Interact · <kbd>Esc</kbd> Menu</span><button type="button" id="fullscreen" disabled>Full screen</button></footer>
+    <p class="touch">The game uses a keyboard and mouse. On a phone, you can explore the <a href="../#art">art journal</a> or listen to the <a href="../#music">forest score</a>.</p>
+    <details class="project-note"><summary>About this game</summary>
+      <p>Three forest friends ask for three different kinds of help. The design notes follow their encounters from the first sketches to a classroom playtest.</p>
+      <p><a href="../project/" target="_blank" rel="noopener">Read the project notes ↗</a></p>
     </details>
     <p id="notice" role="status" hidden></p>
   </main>
   <script src="./Build/play.loader.js"></script>
-  <script src="./player.js"></script>
+  <script src="./player.js?v=art-3"></script>
 </body>
 </html>
