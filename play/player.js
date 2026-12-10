@@ -14,9 +14,9 @@ function showError(message) {
 }
 
 const config = {
-  dataUrl: './Build/play.data.unityweb?v=adventure-1',
-  frameworkUrl: './Build/play.framework.js.unityweb?v=adventure-1',
-  codeUrl: './Build/play.wasm.unityweb?v=adventure-1',
+  dataUrl: './Build/play.data.unityweb?v=cs33',
+  frameworkUrl: './Build/play.framework.js.unityweb?v=cs33',
+  codeUrl: './Build/play.wasm.unityweb?v=cs33',
   streamingAssetsUrl: 'StreamingAssets',
   companyName: 'Non-full-time Developers',
   productName: "Milo's Forest Adventure",
