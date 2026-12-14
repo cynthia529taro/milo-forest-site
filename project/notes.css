@@ -26,9 +26,13 @@
 .results tbody th { font-weight: 450; }
 .results td { white-space: nowrap; }
 .team { list-style: none; padding: 0; margin: 0; }
-.team li { display: flex; justify-content: space-between; gap: 18px; padding-block: 12px; border-bottom: 1px solid var(--line); }
+.team li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 3px 18px; padding-block: 14px; border-bottom: 1px solid var(--line); }
 .team li span { text-align: right; color: var(--muted); }
 .team-name { margin-top: 12px; }
+.team li a { grid-column: 1 / -1; width: fit-content; overflow-wrap: anywhere; color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+.course-details { display: grid; gap: 16px; margin: 26px 0 0; }
+.course-details dt { font-weight: 650; }
+.course-details dd { margin: 2px 0 0; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px 26px; margin-top: 24px; }
 .actions a, .case-footer a { color: var(--forest); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
 .case-footer { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding-block: 28px 42px; font-size: .9rem; }
@@ -45,6 +49,6 @@
 @media (max-width: 450px) {
   .results { padding: 16px 10px; }
   .results th, .results td { padding: 8px 3px; font-size: .88rem; }
-  .team li { flex-wrap: wrap; gap: 4px 16px; }
+  .team li { grid-template-columns: 1fr; gap: 2px; }
   .team li span { text-align: left; }
 }
